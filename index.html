@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PlayApp Technologies — Fun, Offline &amp; Family-Friendly Mobile Games</title>
+  <meta
+    name="description"
+    content="Explore all 11 mobile games by PlayApp Technologies — Ludo, Chess, Arrow Escape, Tic Tac Toe, Sudoku, Word Chef, Connect the Dots, 2048 Merge, and more. Download free on Google Play."
+  />
+  <meta name="theme-color" content="#070b22" />
+  <link rel="canonical" href="https://playapptechnologies-alt.github.io/" />
+
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://playapptechnologies-alt.github.io/" />
+  <meta property="og:site_name" content="PlayApp Technologies" />
+  <meta property="og:title" content="PlayApp Technologies — Games for a Brighter Play" />
+  <meta
+    property="og:description"
+    content="Simple games, big smiles. Discover 11 family-friendly puzzle, board, word, and casual Android games playable offline."
+  />
+  <meta property="og:image" content="https://playapptechnologies-alt.github.io/assets/brand/banner.webp" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="PlayApp Technologies — Games for a Brighter Play" />
+  <meta
+    name="twitter:description"
+    content="Discover 11 family-friendly puzzle, board, word, and casual Android games on Google Play."
+  />
+  <meta name="twitter:image" content="https://playapptechnologies-alt.github.io/assets/brand/banner.webp" />
+
+  <link rel="icon" type="image/webp" href="assets/brand/logo.webp" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- SVG Sprite Definitions -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+    <symbol id="icon-play" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M3.61 1.814L13.793 12 3.61 22.186a1.02 1.02 0 01-.295-.72V2.534c0-.273.11-.53.295-.72zM14.84 13.047l2.58 2.58-11.08 6.32 8.5-8.9zm3.627-2.07l2.893 1.65a.73.73 0 010 1.266l-2.893 1.65-2.852-2.283 2.852-2.283zM6.34 2.053l11.08 6.32-2.58 2.58-8.5-8.9z"/>
+    </symbol>
+    <symbol id="icon-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="11" cy="11" r="7"/>
+      <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+    </symbol>
+    <symbol id="icon-eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z"/>
+      <circle cx="12" cy="12" r="3"/>
+    </symbol>
+    <symbol id="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+      <line x1="4" y1="7" x2="20" y2="7"/>
+      <line x1="4" y1="12" x2="20" y2="12"/>
+      <line x1="4" y1="17" x2="20" y2="17"/>
+    </symbol>
+    <symbol id="icon-external" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+      <polyline points="15 3 21 3 21 9"/>
+      <line x1="10" y1="14" x2="21" y2="3"/>
+    </symbol>
+    <symbol id="icon-video" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <polygon points="5 3 19 12 5 21 5 3"/>
+    </symbol>
+  </svg>
+
+  <!-- Sticky Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-inner">
+      <a href="#home" class="brand" aria-label="PlayApp Technologies Home">
+        <img src="assets/brand/logo.webp" alt="PlayApp Technologies Logo" />
+        <span class="brand-text">
+          <span class="brand-name">PlayApp</span>
+          <span class="brand-sub">Technologies</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#spotlight">Featured</a>
+        <a href="#games">Games</a>
+        <a href="#try-now">Play Demo</a>
+        <a href="#about">About Us</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a
+          href="https://play.google.com/store/apps/dev?id=6113541436689171515"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-play btn-sm"
+        >
+          <svg><use href="#icon-play"/></svg>
+          Google Play Store
+        </a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu" aria-expanded="false">
+          <svg width="22" height="22"><use href="#icon-menu"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobileNav" aria-label="Mobile Navigation">
+      <a href="#spotlight">Featured</a>
+      <a href="#games">Games Catalog</a>
+      <a href="#try-now">Play Mini Demo</a>
+      <a href="#about">About Us</a>
+      <a href="#contact">Contact Us</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a
+        href="https://play.google.com/store/apps/dev?id=6113541436689171515"
+        target="_blank"
+        rel="noopener noreferrer"
+        style="color:#6ee7b7;"
+      >
+        Open Google Play Developer Page ↗
+      </a>
+    </div>
+  </header>
+
+  <main id="home">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-backdrop" aria-hidden="true">
+        <img src="assets/brand/banner.webp" alt="" />
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy reveal visible">
+          <div class="eyebrow">🎮 Indie Mobile Game Studio · India</div>
+          <h1>
+            Simple Games, <span class="gradient-text">Big Smiles.</span>
+          </h1>
+          <p class="lead">
+            <strong>PlayApp Technologies</strong> crafts fun, engaging, and family-friendly mobile games across puzzles, board classics, word challenges, and casual experiences — built to play offline anytime.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#games" class="btn btn-primary">
+              Explore All 11 Games
+            </a>
+            <a
+              href="https://play.google.com/store/apps/dev?id=6113541436689171515"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-play"
+            >
+              <svg><use href="#icon-play"/></svg>
+              Visit Google Play
+            </a>
+            <a href="#try-now" class="btn btn-ghost">
+              Play Quick Demo
+            </a>
+          </div>
+
+          <div class="hero-stats" aria-label="Studio Milestones">
+            <div class="stat-item">
+              <strong>11</strong>
+              <span>Live Games</span>
+            </div>
+            <div class="stat-item">
+              <strong>110K+</strong>
+              <span>Downloads</span>
+            </div>
+            <div class="stat-item">
+              <strong>630+</strong>
+              <span>Player Reviews</span>
+            </div>
+            <div class="stat-item">
+              <strong>3+</strong>
+              <span>Family Rated</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal visible">
+          <div class="phone-stack" aria-label="Featured Game Screenshots">
+            <div class="phone-frame phone-left" data-open-game="dicenest-ludo" title="Preview DiceNest: Classic Ludo Game">
+              <img src="assets/screenshots/dicenest-ludo/1.webp" alt="DiceNest Classic Ludo Game screenshot" />
+            </div>
+            <div class="phone-frame phone-center" data-open-game="arrow-escape" title="Preview Arrow Escape: Tap Away">
+              <img src="assets/screenshots/arrow-escape/1.webp" alt="Arrow Escape Tap Away screenshot" />
+            </div>
+            <div class="phone-frame phone-right" data-open-game="tic-tac-toe" title="Preview Tic Tac Toe: 2 Player & XO">
+              <img src="assets/screenshots/tic-tac-toe/3.webp" alt="Tic Tac Toe 2 Player & XO screenshot" />
+            </div>
+
+            <div class="hero-badge-float">
+              <span class="dot"></span>
+              Play · Think · Challenge · Repeat
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Official Studio Artwork Banner -->
+    <div class="container banner-showcase reveal">
+      <div class="banner-card">
+        <img
+          src="assets/brand/banner.webp"
+          alt="PlayApp Technologies — Games for a Brighter Play featuring Ludo, Chess, Tic Tac Toe, Sudoku, 2048, and Arrow Escape"
+          loading="lazy"
+        />
+      </div>
+    </div>
+
+    <!-- Interactive Featured Spotlight -->
+    <section class="section" id="spotlight">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="eyebrow">⭐ Featured Spotlight</div>
+          <h2>Flagship Picks on Google Play</h2>
+          <p>Tap any game below to preview real gameplay screenshots, latest updates, and jump straight to the Play Store.</p>
+        </div>
+
+        <div class="spotlight-tabs reveal" id="spotlightTabs" role="tablist" aria-label="Featured games"></div>
+        <div class="spotlight-card reveal" id="spotlightCard" role="tabpanel"></div>
+      </div>
+    </section>
+
+    <!-- Full Games Catalog -->
+    <section class="section" id="games">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="eyebrow">🕹️ Full Library</div>
+          <h2>Browse All 11 Games</h2>
+          <p>Filter by genre, search by title, preview real mobile screenshots, and download directly from Google Play.</p>
+        </div>
+
+        <div class="catalog-toolbar reveal">
+          <div class="filter-pills" id="filterPills" role="group" aria-label="Filter games by genre">
+            <button class="filter-pill active" data-filter="All">All Games</button>
+            <button class="filter-pill" data-filter="Board">Board</button>
+            <button class="filter-pill" data-filter="Puzzle">Puzzle</button>
+            <button class="filter-pill" data-filter="Casual">Casual</button>
+            <button class="filter-pill" data-filter="Word">Word</button>
+          </div>
+
+          <div class="catalog-controls">
+            <label class="search-box" aria-label="Search games">
+              <svg><use href="#icon-search"/></svg>
+              <input type="search" id="gameSearch" placeholder="Search games..." autocomplete="off" />
+            </label>
+
+            <select id="gameSort" class="sort-select" aria-label="Sort games">
+              <option value="popular">Most Popular</option>
+              <option value="updated">Recently Updated</option>
+              <option value="title">Title (A–Z)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="games-count" id="gamesCount"></div>
+        <div class="games-grid" id="gamesGrid"></div>
+      </div>
+    </section>
+
+    <!-- Interactive Mini Tic-Tac-Toe Preview -->
+    <section class="section" id="try-now">
+      <div class="container">
+        <div class="arcade-demo reveal">
+          <div class="demo-copy">
+            <div class="eyebrow">⚡ Try It In Your Browser</div>
+            <h3>Play a Quick Round of <span class="gradient-text" style="white-space:nowrap;">Tic Tac Toe</span></h3>
+            <p>
+              Get a taste of our <strong>4.1★ rated Tic Tac Toe: 2 Player &amp; XO</strong> right here — then grab the full Android app for Infinite zero-draw mode, 4×4, 5×5, Ultimate 9-Board, ELO ranks, and 6 unlockable themes!
+            </p>
+
+            <div class="demo-controls">
+              <button class="demo-mode-btn active" data-ttt-mode="ai">vs Smart AI</button>
+              <button class="demo-mode-btn" data-ttt-mode="pvp">2 Player Local</button>
+              <button class="demo-mode-btn" id="tttReset">Reset Board</button>
+            </div>
+
+            <div class="demo-scoreboard">
+              <div class="score-pill">
+                <strong style="color:#00d4ff;" id="scoreX">0</strong>
+                <span>Player X</span>
+              </div>
+              <div class="score-pill">
+                <strong style="color:#cbd5e1;" id="scoreD">0</strong>
+                <span>Draws</span>
+              </div>
+              <div class="score-pill">
+                <strong style="color:#ff4fa3;" id="scoreO">0</strong>
+                <span id="labelO">AI (O)</span>
+              </div>
+            </div>
+
+            <a
+              href="https://play.google.com/store/apps/details?id=com.playapp.criss.cross.xo.tic.tac.toe.online"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-play"
+            >
+              <svg><use href="#icon-play"/></svg>
+              Get Full App on Google Play
+            </a>
+          </div>
+
+          <div class="demo-board-wrap">
+            <div class="demo-status" id="tttStatus">Your turn (X)</div>
+            <div class="ttt-board" id="tttBoard" role="grid" aria-label="Tic Tac Toe Game Board"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-brand-card reveal">
+            <img src="assets/brand/logo.webp" alt="PlayApp Technologies Official Emblem" class="about-logo" loading="lazy" />
+            <h3>PlayApp Technologies</h3>
+            <p class="studio-motto">“Games for a Brighter Play”</p>
+
+            <div class="about-stats-grid">
+              <div class="about-stat">
+                <strong>2021</strong>
+                <span>First Launch</span>
+              </div>
+              <div class="about-stat">
+                <strong>11+</strong>
+                <span>Android Titles</span>
+              </div>
+              <div class="about-stat">
+                <strong>110K+</strong>
+                <span>Total Installs</span>
+              </div>
+              <div class="about-stat">
+                <strong>100%</strong>
+                <span>Offline Friendly</span>
+              </div>
+            </div>
+
+            <a
+              href="https://play.google.com/store/apps/dev?id=6113541436689171515"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-play"
+              style="width:100%;"
+            >
+              <svg><use href="#icon-play"/></svg>
+              View Play Store Developer Page
+            </a>
+            <p style="font-size:0.78rem; color:var(--text-muted); margin:0.85rem 0 0;">
+              Published on Google Play as <strong>PlayApp Technology</strong> · India
+            </p>
+          </div>
+
+          <div class="about-copy reveal">
+            <div class="eyebrow">🚀 About Us</div>
+            <h2>Built for Quick Fun, Sharp Minds &amp; Family Time</h2>
+            <p>
+              PlayApp Technologies is an independent mobile game studio based in India dedicated to crafting joyful, accessible, and family-friendly games. From timeless board classics like <strong>Ludo</strong> and <strong>Chess</strong> to clever modern brain teasers like <strong>Arrow Escape</strong>, <strong>Sudoku Legend</strong>, and <strong>Connect the Dots</strong>, we focus on clean design, smooth controls, and zero-friction gameplay.
+            </p>
+
+            <div class="values-grid">
+              <div class="value-card">
+                <div class="value-icon">📴</div>
+                <h4>Offline-First Gameplay</h4>
+                <p>No Wi-Fi needed. Play during flights, commutes, power cuts, or quiet breaks anywhere.</p>
+              </div>
+              <div class="value-card">
+                <div class="value-icon">👨‍👩‍👧‍👦</div>
+                <h4>Family-Safe (Rated 3+)</h4>
+                <p>Every single title in our catalog is designed to be welcoming for kids, parents, and friends.</p>
+              </div>
+              <div class="value-card">
+                <div class="value-icon">⚡</div>
+                <h4>Lightweight &amp; Fast</h4>
+                <p>Optimized for everyday Android devices with crisp animations, low storage footprint, and smooth performance.</p>
+              </div>
+              <div class="value-card">
+                <div class="value-icon">🔄</div>
+                <h4>Continuously Improved</h4>
+                <p>We listen to player feedback and roll out regular updates with new modes, themes, and polish.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Us Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="eyebrow">📬 Contact Us</div>
+          <h2>Have Feedback, Bug Reports or Business Inquiries?</h2>
+          <p>Reach out to PlayApp Technologies directly — we love hearing from players, partners, and fellow creators.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info-card reveal">
+            <h3>Developer Support</h3>
+            <p>Direct contact information verified from our Google Play Store developer listings.</p>
+
+            <div class="contact-items">
+              <div class="contact-item">
+                <div class="contact-item-icon">✉️</div>
+                <div class="contact-item-text">
+                  <small>Support Email</small>
+                  <a href="mailto:playapp.technologies@gmail.com">playapp.technologies@gmail.com</a>
+                </div>
+                <button class="copy-mini" data-copy="playapp.technologies@gmail.com">Copy</button>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-item-icon">▶️</div>
+                <div class="contact-item-text">
+                  <small>Google Play Developer Page</small>
+                  <a
+                    href="https://play.google.com/store/apps/dev?id=6113541436689171515"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    play.google.com/store/apps/dev?id=6113541436689171515
+                  </a>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-item-icon">📍</div>
+                <div class="contact-item-text">
+                  <small>Studio Location</small>
+                  <span>India</span>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-item-icon">🛡️</div>
+                <div class="contact-item-text">
+                  <small>Privacy Policy</small>
+                  <a
+                    href="https://sites.google.com/view/playapptechnologies/home"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Official PlayApp Privacy Policy ↗
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form-card reveal">
+            <h3>Send Us a Message</h3>
+            <p>Fill out the details below and click Send — your email client will open with everything ready to go.</p>
+
+            <form id="contactForm">
+              <div class="form-grid">
+                <div class="field">
+                  <label for="contactName">Your Name</label>
+                  <input type="text" id="contactName" name="name" placeholder="e.g. Alex" required />
+                </div>
+                <div class="field">
+                  <label for="contactEmail">Your Email</label>
+                  <input type="email" id="contactEmail" name="email" placeholder="alex@example.com" required />
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="contactTopic">Topic / Game</label>
+                <select id="contactTopic" name="topic">
+                  <option value="General Feedback">General Feedback</option>
+                  <option value="Bug Report">Bug Report</option>
+                  <option value="Business / Collaboration">Business / Collaboration</option>
+                  <option value="Feature Request">Feature Request</option>
+                  <option value="Arrow Escape: Tap Away">Arrow Escape: Tap Away</option>
+                  <option value="DiceNest: Classic Ludo Game">DiceNest: Classic Ludo Game</option>
+                  <option value="Ludo Offline Game: 2–4 Players">Ludo Offline Game: 2–4 Players</option>
+                  <option value="Tic Tac Toe: 2 Player & XO">Tic Tac Toe: 2 Player &amp; XO</option>
+                  <option value="Other Game">Other PlayApp Game</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="contactMessage">Message</label>
+                <textarea id="contactMessage" name="message" placeholder="Tell us how we can help or what you loved about the game..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width:100%;">
+                Compose Email to PlayApp Support
+              </button>
+              <p class="form-note">
+                Hosted statically on GitHub Pages — no form data is stored on any third-party server.
+              </p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="brand">
+            <img src="assets/brand/logo.webp" alt="PlayApp Technologies" loading="lazy" />
+            <span class="brand-text">
+              <span class="brand-name">PlayApp</span>
+              <span class="brand-sub">Technologies</span>
+            </span>
+          </a>
+          <p>
+            Creating fun, engaging, and family-friendly mobile games across puzzle, board, word, and casual genres. Play better every day!
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Top Games</h4>
+          <ul>
+            <li><a href="#games" data-footer-open="dicenest-ludo">DiceNest: Classic Ludo</a></li>
+            <li><a href="#games" data-footer-open="ludo-offline">Ludo Offline 2–4 Players</a></li>
+            <li><a href="#games" data-footer-open="tic-tac-toe">Tic Tac Toe: 2 Player</a></li>
+            <li><a href="#games" data-footer-open="arrow-escape">Arrow Escape: Tap Away</a></li>
+            <li><a href="#games" data-footer-open="chess-master">Chess Master</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="#spotlight">Featured Spotlight</a></li>
+            <li><a href="#games">All 11 Games</a></li>
+            <li><a href="#try-now">Play Mini Demo</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#contact">Contact Support</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Official Links</h4>
+          <ul>
+            <li>
+              <a href="https://play.google.com/store/apps/dev?id=6113541436689171515" target="_blank" rel="noopener noreferrer">
+                Google Play Developer Page ↗
+              </a>
+            </li>
+            <li><a href="privacy.html">Privacy &amp; App Support</a></li>
+            <li>
+              <a href="https://sites.google.com/view/playapptechnologies/home" target="_blank" rel="noopener noreferrer">
+                Official Privacy Policy ↗
+              </a>
+            </li>
+            <li><a href="mailto:playapp.technologies@gmail.com">playapp.technologies@gmail.com</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="currentYear"></span> PlayApp Technologies. All rights reserved.</span>
+        <span>Developer on Google Play: PlayApp Technology (ID: 6113541436689171515)</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Game Preview Modal -->
+  <div class="modal-backdrop" id="gameModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog">
+      <button class="modal-close" id="modalClose" aria-label="Close game preview">&times;</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <!-- Fullscreen Screenshot Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot Zoom View">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close zoomed screenshot">&times;</button>
+    <img id="lightboxImg" src="" alt="Zoomed game screenshot" />
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+  <script src="js/games-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
