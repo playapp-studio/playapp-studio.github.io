@@ -32,6 +32,7 @@ PlayAppWebsite/
 │   ├── brand/          # Official PlayApp logo & banner
 │   ├── icons/          # All 11 app icons (.webp)
 │   └── screenshots/    # 57 portrait gameplay screenshots (.webp)
+├── app-ads.txt         # Authorized digital sellers file for AdMob
 ├── robots.txt          # Search engine crawling rules
 ├── sitemap.xml         # Sitemap for Google Search Console
 ├── .nojekyll           # Disables Jekyll on GitHub Pages
