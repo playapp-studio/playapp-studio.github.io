@@ -1,44 +1,44 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://playapptechnologies-alt.github.io/</loc>
+    <loc>https://playapp-studio.github.io/</loc>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://playapptechnologies-alt.github.io/games.html</loc>
+    <loc>https://playapp-studio.github.io/games.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://playapptechnologies-alt.github.io/play-demo.html</loc>
+    <loc>https://playapp-studio.github.io/play-demo.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://playapptechnologies-alt.github.io/about.html</loc>
+    <loc>https://playapp-studio.github.io/about.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://playapptechnologies-alt.github.io/contact.html</loc>
+    <loc>https://playapp-studio.github.io/contact.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://playapptechnologies-alt.github.io/privacy.html</loc>
+    <loc>https://playapp-studio.github.io/privacy.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
-  <url><loc>https://playapptechnologies-alt.github.io/game.html?id=arrow-escape</loc></url>
-  <url><loc>https://playapptechnologies-alt.github.io/game.html?id=dicenest-ludo</loc></url>
-  <url><loc>https://playapptechnologies-alt.github.io/game.html?id=ludo-offline</loc></url>
-  <url><loc>https://playapptechnologies-alt.github.io/game.html?id=tic-tac-toe</loc></url>
-  <url><loc>https://playapptechnologies-alt.github.io/game.html?id=chess-master</loc></url>
-  <url><loc>https://playapptechnologies-alt.github.io/game.html?id=connect-the-dots</loc></url>
-  <url><loc>https://playapptechnologies-alt.github.io/game.html?id=relaxing-coloring</loc></url>
-  <url><loc>https://playapptechnologies-alt.github.io/game.html?id=all-in-one-offline-games</loc></url>
-  <url><loc>https://playapptechnologies-alt.github.io/game.html?id=2048-merge</loc></url>
-  <url><loc>https://playapptechnologies-alt.github.io/game.html?id=word-chef</loc></url>
-  <url><loc>https://playapptechnologies-alt.github.io/game.html?id=sudoku-legend</loc></url>
+  <url><loc>https://playapp-studio.github.io/game.html?id=arrow-escape</loc></url>
+  <url><loc>https://playapp-studio.github.io/game.html?id=dicenest-ludo</loc></url>
+  <url><loc>https://playapp-studio.github.io/game.html?id=ludo-offline</loc></url>
+  <url><loc>https://playapp-studio.github.io/game.html?id=tic-tac-toe</loc></url>
+  <url><loc>https://playapp-studio.github.io/game.html?id=chess-master</loc></url>
+  <url><loc>https://playapp-studio.github.io/game.html?id=connect-the-dots</loc></url>
+  <url><loc>https://playapp-studio.github.io/game.html?id=relaxing-coloring</loc></url>
+  <url><loc>https://playapp-studio.github.io/game.html?id=all-in-one-offline-games</loc></url>
+  <url><loc>https://playapp-studio.github.io/game.html?id=2048-merge</loc></url>
+  <url><loc>https://playapp-studio.github.io/game.html?id=word-chef</loc></url>
+  <url><loc>https://playapp-studio.github.io/game.html?id=sudoku-legend</loc></url>
 </urlset>

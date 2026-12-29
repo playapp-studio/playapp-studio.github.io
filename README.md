@@ -2,8 +2,8 @@
 
 A fast, responsive, zero-build **GitHub Pages** showcase website for **PlayApp Technologies** (`PlayApp Technology` on Google Play), featuring all **11 live Android games** with local high-resolution icons, portrait screenshot previews, direct Google Play redirection, an interactive Tic Tac Toe mini-demo, About Us, Contact Us, and Privacy Policy links.
 
-- **Live Website:** https://playapptechnologies-alt.github.io/
-- **Repository:** https://github.com/playapptechnologies-alt/playapptechnologies-alt.github.io
+- **Live Website:** https://playapp-studio.github.io/
+- **Repository:** https://github.com/playapp-studio/playapp-studio.github.io
 - **Google Play Developer Page:** https://play.google.com/store/apps/dev?id=6113541436689171515
 - **Support Email:** `playapp.technologies@gmail.com`
 - **Privacy Policy:** https://sites.google.com/view/playapptechnologies/home
