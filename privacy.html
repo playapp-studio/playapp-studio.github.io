@@ -17,22 +17,39 @@
   <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
-  <header class="site-header scrolled">
+  <header class="site-header scrolled" id="siteHeader" data-fixed-solid="true">
     <div class="container nav-inner">
       <a href="index.html" class="brand">
-        <img src="assets/brand/logo.webp" alt="PlayApp Technologies" />
+        <img src="assets/brand/logo.webp" alt="PlayApp Technologies Logo" />
         <span class="brand-text">
           <span class="brand-name">PlayApp</span>
           <span class="brand-sub">Technologies</span>
         </span>
       </a>
-      <nav class="nav-links">
-        <a href="index.html#games">All Games</a>
-        <a href="index.html#about">About Us</a>
-        <a href="index.html#contact">Contact</a>
-        <a href="index.html#privacy">Privacy Summary</a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="index.html">Home</a>
+        <a href="games.html">Games</a>
+        <a href="play-demo.html">Play Demo</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+        <a href="privacy.html" class="active">Privacy Policy</a>
       </nav>
-      <a href="index.html" class="btn btn-ghost btn-sm">← Back to Home</a>
+      <div class="nav-actions">
+        <a href="https://play.google.com/store/apps/dev?id=6113541436689171515" target="_blank" rel="noopener noreferrer" class="btn btn-play btn-sm">
+          Play Store
+        </a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu" aria-expanded="false">
+          <span style="font-size:1.2rem; line-height:1;">☰</span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-nav" id="mobileNav" aria-label="Mobile Navigation">
+      <a href="index.html">Home</a>
+      <a href="games.html">All 11 Games</a>
+      <a href="play-demo.html">Play Demo</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact Us</a>
+      <a href="privacy.html" class="active">Privacy Policy</a>
     </div>
   </header>
 
@@ -201,11 +218,57 @@
     </article>
   </main>
 
-  <footer class="site-footer" style="padding:1.8rem 0;">
-    <div class="container footer-bottom" style="border-top:none; padding-top:0; padding-right:0;">
-      <span>© 2026 PlayApp Technologies</span>
-      <a href="index.html">Back to PlayApp Showcase →</a>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand">
+            <img src="assets/brand/logo.webp" alt="PlayApp Technologies" loading="lazy" />
+            <span class="brand-text">
+              <span class="brand-name">PlayApp</span>
+              <span class="brand-sub">Technologies</span>
+            </span>
+          </a>
+          <p>Creating fun, engaging, and family-friendly mobile games across puzzle, board, word, and casual genres.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Top Games</h4>
+          <ul>
+            <li><a href="game.html?id=dicenest-ludo">DiceNest: Classic Ludo</a></li>
+            <li><a href="game.html?id=ludo-offline">Ludo Offline 2–4 Players</a></li>
+            <li><a href="game.html?id=tic-tac-toe">Tic Tac Toe: 2 Player</a></li>
+            <li><a href="game.html?id=arrow-escape">Arrow Escape: Tap Away</a></li>
+            <li><a href="game.html?id=chess-master">Chess Master</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="games.html">Games</a></li>
+            <li><a href="play-demo.html">Play Demo</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Official Links</h4>
+          <ul>
+            <li><a href="https://play.google.com/store/apps/dev?id=6113541436689171515" target="_blank" rel="noopener noreferrer">Google Play Developer Page ↗</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="https://sites.google.com/view/playapptechnologies/terms-of-services" target="_blank" rel="noopener noreferrer">Terms of Service ↗</a></li>
+            <li><a href="mailto:playapp.technologies@gmail.com">playapp.technologies@gmail.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="currentYear"></span> PlayApp Technologies. All rights reserved.</span>
+        <span>Developer on Google Play: PlayApp Technology (ID: 6113541436689171515)</span>
+      </div>
     </div>
   </footer>
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+  <script src="js/games-data.js"></script>
+  <script src="js/app.js"></script>
 </body>
 </html>

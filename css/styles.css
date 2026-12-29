@@ -321,7 +321,24 @@ select {
   position: relative;
 }
 
-.nav-links a:hover {
+.nav-links a:hover,
+.nav-links a.active {
+  color: var(--gold);
+}
+
+.nav-links a.active::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -6px;
+  height: 2px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--gold), var(--cyan));
+}
+
+.mobile-nav a.active {
+  background: rgba(255, 210, 51, 0.14);
   color: var(--gold);
 }
 
@@ -2203,6 +2220,227 @@ select {
 
   .policy-card {
     padding: 1.45rem;
+  }
+}
+
+/* ==========================================================================
+   Multi-Page Layouts (Page Hero, Home Hub, Dedicated Game Details)
+   ========================================================================== */
+
+.page-hero {
+  padding: 2.8rem 0 1.4rem;
+  text-align: center;
+}
+
+.page-hero h1 {
+  margin: 0 0 0.65rem;
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4vw, 3.1rem);
+  line-height: 1.12;
+}
+
+.page-hero p {
+  margin: 0 auto;
+  max-width: 680px;
+  color: var(--text-secondary);
+  font-size: 1.03rem;
+}
+
+.page-section {
+  padding: 1.5rem 0 4rem;
+}
+
+/* Home quick-navigation hub cards */
+.home-hub-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.15rem;
+}
+
+.hub-card {
+  display: flex;
+  flex-direction: column;
+  padding: 1.5rem;
+  border-radius: var(--radius-md);
+  background: linear-gradient(155deg, rgba(20, 32, 82, 0.78), rgba(10, 16, 46, 0.92));
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-card);
+  transition: transform 0.25s var(--ease), border-color 0.25s var(--ease), box-shadow 0.25s var(--ease);
+}
+
+.hub-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--gold);
+  box-shadow: 0 20px 42px rgba(0, 0, 0, 0.5);
+}
+
+.hub-card-icon {
+  font-size: 1.85rem;
+  margin-bottom: 0.7rem;
+}
+
+.hub-card h3 {
+  margin: 0 0 0.4rem;
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+}
+
+.hub-card p {
+  margin: 0 0 1rem;
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+  flex: 1;
+}
+
+.hub-card-link {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--gold);
+}
+
+/* Dedicated game.html Details Page */
+.back-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 1.8rem 0 1.2rem;
+}
+
+.game-detail-card {
+  padding: 2.25rem;
+  border-radius: var(--radius-lg);
+  background:
+    radial-gradient(circle at 85% 15%, var(--detail-accent, rgba(0, 212, 255, 0.16)), transparent 52%),
+    linear-gradient(155deg, rgba(20, 32, 82, 0.86), rgba(9, 14, 42, 0.95));
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-lg);
+}
+
+.game-detail-grid {
+  display: grid;
+  grid-template-columns: 0.88fr 1.12fr;
+  gap: 2.4rem;
+  align-items: start;
+}
+
+.game-detail-header {
+  display: flex;
+  align-items: center;
+  gap: 1.1rem;
+  margin-bottom: 1.15rem;
+}
+
+.game-detail-header img {
+  width: 86px;
+  height: 86px;
+  border-radius: 22px;
+  object-fit: cover;
+  border: 2px solid rgba(255, 255, 255, 0.18);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.5);
+  flex-shrink: 0;
+}
+
+.game-detail-header h1 {
+  margin: 0.25rem 0 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.6rem, 3vw, 2.35rem);
+  line-height: 1.14;
+}
+
+.game-detail-desc {
+  margin: 0 0 1.35rem;
+  color: var(--text-secondary);
+  font-size: 1.02rem;
+  line-height: 1.65;
+}
+
+.game-detail-card .modal-specs {
+  margin-bottom: 1.4rem;
+}
+
+.game-detail-meta-footer {
+  margin-top: 1.25rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  line-height: 1.7;
+}
+
+.game-pager {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 1.75rem;
+}
+
+.pager-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.85rem 1.2rem;
+  border-radius: var(--radius-md);
+  background: rgba(16, 26, 68, 0.7);
+  border: 1px solid var(--border);
+  transition: all 0.22s var(--ease);
+  max-width: 100%;
+}
+
+.pager-link:hover {
+  border-color: var(--gold);
+  transform: translateY(-2px);
+}
+
+.pager-link img {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.pager-link small {
+  display: block;
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.pager-link strong {
+  font-family: var(--font-display);
+  font-size: 0.96rem;
+}
+
+@media (max-width: 1024px) {
+  .home-hub-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .game-detail-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 760px) {
+  .home-hub-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .game-detail-card {
+    padding: 1.35rem;
+  }
+
+  .game-detail-header img {
+    width: 68px;
+    height: 68px;
+  }
+
+  .game-pager {
+    flex-direction: column;
   }
 }
 

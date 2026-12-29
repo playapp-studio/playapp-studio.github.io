@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Play Demo — Tic Tac Toe | PlayApp Technologies</title>
+  <meta name="description" content="Play a free quick round of Tic Tac Toe against Smart AI or 2 Player Local right in your browser." />
+  <meta name="theme-color" content="#070b22" />
+  <link rel="canonical" href="https://playapptechnologies-alt.github.io/play-demo.html" />
+  <link rel="icon" type="image/webp" href="assets/brand/logo.webp" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+    <symbol id="icon-play" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M3.61 1.814L13.793 12 3.61 22.186a1.02 1.02 0 01-.295-.72V2.534c0-.273.11-.53.295-.72zM14.84 13.047l2.58 2.58-11.08 6.32 8.5-8.9zm3.627-2.07l2.893 1.65a.73.73 0 010 1.266l-2.893 1.65-2.852-2.283 2.852-2.283zM6.34 2.053l11.08 6.32-2.58 2.58-8.5-8.9z"/>
+    </symbol>
+    <symbol id="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+      <line x1="4" y1="7" x2="20" y2="7"/>
+      <line x1="4" y1="12" x2="20" y2="12"/>
+      <line x1="4" y1="17" x2="20" y2="17"/>
+    </symbol>
+  </svg>
+
+  <header class="site-header scrolled" id="siteHeader" data-fixed-solid="true">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <img src="assets/brand/logo.webp" alt="PlayApp Technologies Logo" />
+        <span class="brand-text">
+          <span class="brand-name">PlayApp</span>
+          <span class="brand-sub">Technologies</span>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="index.html">Home</a>
+        <a href="games.html">Games</a>
+        <a href="play-demo.html" class="active">Play Demo</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+        <a href="privacy.html">Privacy Policy</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="https://play.google.com/store/apps/dev?id=6113541436689171515" target="_blank" rel="noopener noreferrer" class="btn btn-play btn-sm">
+          <svg><use href="#icon-play"/></svg>
+          Play Store
+        </a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu" aria-expanded="false">
+          <svg width="22" height="22"><use href="#icon-menu"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-nav" id="mobileNav" aria-label="Mobile Navigation">
+      <a href="index.html">Home</a>
+      <a href="games.html">All 11 Games</a>
+      <a href="play-demo.html" class="active">Play Demo</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact Us</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="https://play.google.com/store/apps/dev?id=6113541436689171515" target="_blank" rel="noopener noreferrer" style="color:#6ee7b7;">
+        Google Play Developer Page ↗
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="eyebrow">⚡ Browser Play Demo</div>
+        <h1>Play <span class="gradient-text" style="white-space:nowrap;">Tic Tac Toe</span></h1>
+        <p>Challenge our Smart AI or play locally with a friend — right here in your browser.</p>
+      </div>
+    </section>
+
+    <section class="page-section">
+      <div class="container">
+        <div class="arcade-demo">
+          <div class="demo-copy">
+            <h3>Quick Match Demo</h3>
+            <p>
+              Enjoy this preview of our <strong>4.1★ rated Tic Tac Toe: 2 Player &amp; XO</strong>! Download the full Android app for Infinite zero-draw mode, 4×4, 5×5, Ultimate 9-Board, ELO ranks, trophies, and 6 unlockable themes.
+            </p>
+
+            <div class="demo-controls">
+              <button class="demo-mode-btn active" data-ttt-mode="ai">vs Smart AI</button>
+              <button class="demo-mode-btn" data-ttt-mode="pvp">2 Player Local</button>
+              <button class="demo-mode-btn" id="tttReset">Reset Board</button>
+            </div>
+
+            <div class="demo-scoreboard">
+              <div class="score-pill"><strong style="color:#00d4ff;" id="scoreX">0</strong><span>Player X</span></div>
+              <div class="score-pill"><strong style="color:#cbd5e1;" id="scoreD">0</strong><span>Draws</span></div>
+              <div class="score-pill"><strong style="color:#ff4fa3;" id="scoreO">0</strong><span id="labelO">AI (O)</span></div>
+            </div>
+
+            <div style="display:flex; flex-wrap:wrap; gap:0.7rem;">
+              <a
+                href="https://play.google.com/store/apps/details?id=com.playapp.criss.cross.xo.tic.tac.toe.online"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-play"
+              >
+                <svg><use href="#icon-play"/></svg>
+                Get Full App on Google Play
+              </a>
+              <a href="game.html?id=tic-tac-toe" class="btn btn-ghost">Game Details</a>
+            </div>
+          </div>
+
+          <div class="demo-board-wrap">
+            <div class="demo-status" id="tttStatus">Your turn (X)</div>
+            <div class="ttt-board" id="tttBoard" role="grid" aria-label="Tic Tac Toe Game Board"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand">
+            <img src="assets/brand/logo.webp" alt="PlayApp Technologies" loading="lazy" />
+            <span class="brand-text">
+              <span class="brand-name">PlayApp</span>
+              <span class="brand-sub">Technologies</span>
+            </span>
+          </a>
+          <p>Creating fun, engaging, and family-friendly mobile games across puzzle, board, word, and casual genres.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Top Games</h4>
+          <ul>
+            <li><a href="game.html?id=dicenest-ludo">DiceNest: Classic Ludo</a></li>
+            <li><a href="game.html?id=ludo-offline">Ludo Offline 2–4 Players</a></li>
+            <li><a href="game.html?id=tic-tac-toe">Tic Tac Toe: 2 Player</a></li>
+            <li><a href="game.html?id=arrow-escape">Arrow Escape: Tap Away</a></li>
+            <li><a href="game.html?id=chess-master">Chess Master</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="games.html">Games</a></li>
+            <li><a href="play-demo.html">Play Demo</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Official Links</h4>
+          <ul>
+            <li><a href="https://play.google.com/store/apps/dev?id=6113541436689171515" target="_blank" rel="noopener noreferrer">Google Play Developer Page ↗</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="https://sites.google.com/view/playapptechnologies/terms-of-services" target="_blank" rel="noopener noreferrer">Terms of Service ↗</a></li>
+            <li><a href="mailto:playapp.technologies@gmail.com">playapp.technologies@gmail.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="currentYear"></span> PlayApp Technologies. All rights reserved.</span>
+        <span>Developer on Google Play: PlayApp Technology (ID: 6113541436689171515)</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+  <script src="js/games-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

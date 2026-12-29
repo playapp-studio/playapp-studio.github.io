@@ -21,20 +21,25 @@ A fast, responsive, zero-build **GitHub Pages** showcase website for **PlayApp T
 
 ```text
 PlayAppWebsite/
-├── index.html          # Main landing page & game showcase
-├── privacy.html        # Companion privacy & app support page
+├── index.html          # Home page (hero, banner, featured spotlight & quick links)
+├── games.html          # All 11 games catalog (filters, search, sort)
+├── game.html           # Dedicated game details page (?id=<slug>)
+├── play-demo.html      # Interactive Tic Tac Toe browser demo
+├── about.html          # About Us page
+├── contact.html        # Contact Us page & support form
+├── privacy.html        # Full Privacy Policy page
+├── app-ads.txt         # Authorized digital sellers file for AdMob
+├── robots.txt          # Search engine crawling rules
+├── sitemap.xml         # Sitemap for Google Search Console
 ├── css/
 │   └── styles.css      # Cosmic arcade responsive design system
 ├── js/
 │   ├── games-data.js   # Structured catalog of all 11 Play Store games
-│   └── app.js          # Filters, spotlight, preview modal, mini-game, contact form
+│   └── app.js          # Page-aware logic for spotlight, catalog, game details, demo & contact
 ├── assets/
 │   ├── brand/          # Official PlayApp logo & banner
 │   ├── icons/          # All 11 app icons (.webp)
 │   └── screenshots/    # 57 portrait gameplay screenshots (.webp)
-├── app-ads.txt         # Authorized digital sellers file for AdMob
-├── robots.txt          # Search engine crawling rules
-├── sitemap.xml         # Sitemap for Google Search Console
 ├── .nojekyll           # Disables Jekyll on GitHub Pages
 └── .gitignore
 ```
