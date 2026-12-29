@@ -438,16 +438,16 @@ const GAMES = [
     whatsNew:
       "Fresh Wooden Edition redesign & 4 themes (Wood, Paper, Minimal & Neon Arcade), 5 board sizes (3×3 to 8×8), 90s Time Attack (+2s per merge), Daily Challenges & Quests, Weekly Streaks, Undo/Swap/Smash power-ups, relaxing music, and bug fixes.",
     dataSafety: "No data collected · No data shared with third parties",
-    icon: "assets/icons/2048-merge.webp",
+    icon: "assets/icons/2048-merge.webp?v=1.3",
     screenshots: [
-      "assets/screenshots/2048-merge/1.webp",
-      "assets/screenshots/2048-merge/2.webp",
-      "assets/screenshots/2048-merge/3.webp",
-      "assets/screenshots/2048-merge/4.webp",
-      "assets/screenshots/2048-merge/5.webp",
-      "assets/screenshots/2048-merge/6.webp",
-      "assets/screenshots/2048-merge/7.webp",
-      "assets/screenshots/2048-merge/8.webp"
+      "assets/screenshots/2048-merge/1.webp?v=1.3",
+      "assets/screenshots/2048-merge/2.webp?v=1.3",
+      "assets/screenshots/2048-merge/3.webp?v=1.3",
+      "assets/screenshots/2048-merge/4.webp?v=1.3",
+      "assets/screenshots/2048-merge/5.webp?v=1.3",
+      "assets/screenshots/2048-merge/6.webp?v=1.3",
+      "assets/screenshots/2048-merge/7.webp?v=1.3",
+      "assets/screenshots/2048-merge/8.webp?v=1.3"
     ]
   },
   {
